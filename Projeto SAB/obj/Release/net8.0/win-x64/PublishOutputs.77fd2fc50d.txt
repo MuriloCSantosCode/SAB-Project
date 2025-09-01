@@ -1,0 +1,2 @@
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Release\net8.0\win-x64\publish\Projeto SAB.pdb
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Release\net8.0\win-x64\publish\Projeto SAB.exe

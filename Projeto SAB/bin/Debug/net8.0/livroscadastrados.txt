@@ -1,0 +1,64 @@
+1|1984|1949|Distopia|5|Uma sociedade totalitária onde o governo controla tudo.|2
+2|Dom Quixote|1605|Clássico|4|Um cavaleiro louco e suas aventuras pela Espanha.|1
+3|O Apanhador no Campo de Centeio|1951|Romance|3|Um adolescente rebelde critica o mundo adulto.|1
+4|Cem Anos de Solidão|1967|Realismo Mágico|6|A história da família Buendía na fictícia Macondo.|2
+5|Orgulho e Preconceito|1813|Romance|5|Elizabeth Bennet enfrenta preconceitos em busca do amor.|3
+6|O Senhor dos Anéis|1954|Fantasia|7|Uma jornada para destruir um anel poderoso.|4
+7|Harry Potter e a Pedra Filosofal|1997|Fantasia|10|Um garoto descobre que é um bruxo e vai para Hogwarts.|7
+8|A Revolução dos Bichos|1945|Sátira|4|Animais tomam uma fazenda e tentam governar a si mesmos.|2
+9|A Menina que Roubava Livros|2005|Drama|6|Uma garota encontra esperança nos livros durante a guerra.|3
+10|A Culpa é das Estrelas|2012|Romance|8|Dois adolescentes com câncer vivem uma história de amor.|4
+11|Jogos Vorazes|2008|Distopia|7|Jovens são forçados a lutar até a morte em um reality show.|5
+12|O Pequeno Príncipe|1943|Fábula|5|Um príncipe viaja por planetas em busca de sabedoria.|2
+13|O Código Da Vinci|2003|Suspense|6|Um simbologista desvenda um mistério ligado à arte e religião.|3
+14|O Nome do Vento|2007|Fantasia|5|A vida de um herói e músico poderoso é narrada por ele mesmo.|1
+15|Ensaio Sobre a Cegueira|1995|Drama|4|Uma epidemia de cegueira se espalha por uma cidade.|2
+16|O Hobbit|1937|Fantasia|6|Um hobbit embarca em uma jornada para recuperar um tesouro.|3
+17|As Crônicas de Nárnia|1950|Fantasia|8|Crianças descobrem um mundo mágico dentro de um guarda-roupa.|4
+18|A Metamorfose|1915|Ficção|3|Um homem acorda transformado em um inseto.|1
+19|O Morro dos Ventos Uivantes|1847|Romance|4|Uma história de amor e vingança em um cenário gótico.|2
+20|O Silmarillion|1977|Fantasia|5|As origens mitológicas do mundo de Tolkien.|1
+21|O Médico e o Monstro|1886|Terror|3|Um médico cria uma poção que revela seu lado sombrio.|1
+22|O Retrato de Dorian Gray|1890|Clássico|4|Um homem mantém a juventude enquanto seu retrato envelhece.|2
+23|Drácula|1897|Terror|5|O conde vampiro espalha o terror na Inglaterra vitoriana.|2
+24|Frankenstein|1818|Terror|4|Um cientista cria vida e enfrenta as consequências.|1
+25|A Ilha do Tesouro|1883|Aventura|5|Garotos em busca de um tesouro pirata.|3
+26|It: A Coisa|1986|Terror|6|Um grupo enfrenta uma entidade que muda de forma.|3
+27|Carrie|1974|Terror|4|Uma jovem com poderes telecinéticos se vinga de seus colegas.|2
+28|Misery|1987|Suspense|4|Um escritor é mantido refém por uma fã obsessiva.|2
+29|O Iluminado|1977|Terror|5|Uma família isolada em um hotel enfrenta forças sobrenaturais.|3
+30|O Lobo da Estepe|1927|Filosófico|3|Um homem em conflito entre a humanidade e a selvageria.|1
+31|O Jogador|1867|Drama|4|Um homem viciado em jogos de azar se autodestrói.|2
+32|Anna Kariênina|1877|Romance|5|Uma mulher luta entre o dever e o amor na Rússia czarista.|2
+33|Crime e Castigo|1866|Drama|5|Um homem tenta justificar um assassinato com ideias filosóficas.|2
+34|Guerra e Paz|1869|Histórico|6|A vida de famílias russas durante as Guerras Napoleônicas.|3
+35|Os Irmãos Karamázov|1880|Filosófico|4|Conflitos familiares e existenciais na Rússia.|1
+36|A Divina Comédia|1320|Épico|3|A jornada de Dante pelo Inferno, Purgatório e Paraíso.|1
+37|Inferno|2013|Suspense|5|Um simbologista desvenda um enigma envolvendo Dante.|2
+38|O Alquimista|1988|Fábula|6|Um pastor busca um tesouro e encontra o sentido da vida.|3
+39|Veronika Decide Morrer|1998|Drama|4|Uma jovem descobre a beleza da vida após tentar se matar.|2
+40|Onze Minutos|2003|Romance|4|A trajetória de uma garota brasileira na Europa.|1
+41|Brida|1990|Romance|3|Uma jovem busca autoconhecimento e sabedoria espiritual.|1
+42|O Diário de Anne Frank|1947|Biografia|5|A vida de uma jovem judia escondida durante o Holocausto.|2
+43|O Caçador de Pipas|2003|Drama|6|A amizade e culpa entre dois garotos no Afeganistão.|3
+44|A Cidade do Sol|2007|Drama|5|Mulheres enfrentam opressão no Afeganistão.|2
+45|Mil Sóis Resplandecentes|2007|Drama|6|Duas mulheres compartilham dores e resistência.|3
+46|O Menino do Pijama Listrado|2006|Drama|5|A amizade entre dois garotos separados por uma cerca.|2
+47|A Sombra do Vento|2001|Suspense|6|Um garoto descobre um livro misterioso em Barcelona.|3
+48|A Garota no Trem|2015|Suspense|5|Uma mulher presencia algo estranho em um trem.|2
+49|Antes de Dormir|2011|Suspense|4|Uma mulher perde a memória e tenta reconstruir seu passado.|1
+50|A Paciente Silenciosa|2019|Suspense|4|Uma pintora mata o marido e se recusa a falar.|2
+51|Duna|1965|Ficção Científica|7|A luta pelo controle de um planeta desértico.|4
+52|Neuromancer|1984|Cyberpunk|4|Um hacker é recrutado para uma missão de alto risco.|2
+53|Fundação|1951|Ficção Científica|5|A queda de um império galáctico e a ciência do futuro.|2
+54|Solaris|1961|Ficção Científica|4|Um planeta vivo manipula as memórias dos astronautas.|1
+55|Admirável Mundo Novo|1932|Distopia|5|Um mundo onde o controle se dá por prazer e condicionamento.|3
+56|O Fim da Eternidade|1955|Ficção Científica|4|Agentes controlam o tempo para evitar desastres.|1
+57|O Homem do Castelo Alto|1962|Ucronia|5|E se o Eixo tivesse vencido a Segunda Guerra Mundial?|2
+58|Kindred|1979|Ficção Científica|4|Uma mulher negra viaja no tempo até a escravidão.|1
+59|O Conto da Aia|1985|Distopia|3|Mulheres vivem como reprodutoras em um regime teocrático.|1
+60|Estação Onze|2014|Pós-apocalíptico|5|Após uma pandemia, uma trupe de teatro tenta manter a cultura.|2
+61|A Estrada|2006|Pós-apocalíptico|4|Pai e filho vagam por um mundo destruído.|2
+62|O Doador de Memórias|1993|Distopia|4|Um jovem descobre verdades sombrias sobre sua sociedade.|2
+63|A Máquina do Tempo|1895|Ficção Científica|4|Um cientista viaja ao futuro distante.|1
+64|Frankenstein em Bagdá|2013|Terror|4|Um homem monta um corpo com partes de vítimas da guerra.|2

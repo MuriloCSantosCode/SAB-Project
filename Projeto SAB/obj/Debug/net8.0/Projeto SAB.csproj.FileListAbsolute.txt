@@ -1,0 +1,14 @@
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Debug\net8.0\Projeto SAB.exe
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Debug\net8.0\Projeto SAB.deps.json
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Debug\net8.0\Projeto SAB.runtimeconfig.json
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Debug\net8.0\Projeto SAB.dll
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\bin\Debug\net8.0\Projeto SAB.pdb
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.AssemblyInfoInputs.cache
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.AssemblyInfo.cs
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.csproj.CoreCompileInputs.cache
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.dll
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\refint\Projeto SAB.dll
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.pdb
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\Projeto SAB.genruntimeconfig.cache
+C:\Users\PC2\Documents\Murilo (Não mexer)\Estudos\Intermediario\Projeto SAB\Projeto SAB\obj\Debug\net8.0\ref\Projeto SAB.dll

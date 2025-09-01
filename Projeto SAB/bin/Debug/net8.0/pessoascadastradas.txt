@@ -1,0 +1,39 @@
+1|Ana Beatriz Silva|12/04/1993|Feminino|São Paulo|ana.silva93@gmail.com
+2|Carlos Eduardo Pereira|23/09/1985|Masculino|Rio de Janeiro|carlosp1985@yahoo.com
+3|Mariana Rocha|15/06/2000|Feminino|Belo Horizonte|mari.rocha2000@outlook.com
+4|Rafael Torres|08/02/1991|Masculino|Porto Alegre|rafael.torres91@gmail.com
+5|Juliana Mendes|30/11/1987|Feminino|Curitiba|julimendes@gmail.com
+6|Lucas Andrade|17/01/1995|Masculino|Salvador|lucas.andrade95@hotmail.com
+7|Fernanda Castro|09/05/1998|Feminino|Brasília|fernandacastro98@yahoo.com
+8|Diego Lima|25/08/1983|Masculino|Recife|diegolima83@gmail.com
+9|Patrícia Gomes|14/07/1990|Feminino|Fortaleza|patricia.gomes90@outlook.com
+10|Tiago Almeida|03/10/1992|Masculino|Manaus|tiagoalmeida92@hotmail.com
+11|Camila Ferreira|22/12/1989|Feminino|Belém|camila.ferreira89@gmail.com
+12|Renato Barbosa|06/03/1984|Masculino|Goiânia|renatob84@yahoo.com
+13|Larissa Martins|19/09/1997|Feminino|Campinas|larissa.martins97@gmail.com
+14|Bruno Henrique Souza|28/06/1988|Masculino|Niterói|bruno.souza88@hotmail.com
+15|Isabela Nogueira|11/11/1994|Feminino|João Pessoa|isabela.nogueira94@gmail.com
+16|Gustavo Ramos|04/01/1986|Masculino|Cuiabá|gustavoramos86@outlook.com
+17|Amanda Duarte|16/05/1991|Feminino|São Luís|amanda.duarte91@gmail.com
+18|Eduardo Vieira|13/07/1993|Masculino|Florianópolis|eduardo.vieira93@hotmail.com
+19|Tatiane Lopes|29/10/1990|Feminino|Maceió|tatiane.lopes90@yahoo.com
+20|Felipe Araújo|02/02/1996|Masculino|Natal|felipe.araujo96@gmail.com
+21|Vanessa Carvalho|07/04/1987|Feminino|Teresina|vanessa.carvalho87@outlook.com
+22|André Matos|21/06/1989|Masculino|São Bernardo do Campo|andrematos89@gmail.com
+23|Daniela Figueiredo|24/12/1992|Feminino|Osasco|daniela.figueiredo92@yahoo.com
+24|Leonardo Costa|15/08/1985|Masculino|Santos|leonardocosta85@hotmail.com
+25|Aline Moreira|10/03/1998|Feminino|Ribeirão Preto|aline.moreira98@gmail.com
+26|Marcelo Brito|01/11/1984|Masculino|Campo Grande|marcelo.brito84@outlook.com
+27|Bruna Teixeira|27/07/1995|Feminino|Uberlândia|brunateixeira95@gmail.com
+28|João Pedro Lima|05/05/1990|Masculino|Londrina|joaopedro.lima90@hotmail.com
+29|Nicole Ribeiro|30/09/1991|Feminino|Joinville|nicole.ribeiro91@yahoo.com
+30|Henrique Neves|26/01/1986|Masculino|Aracaju|henrique.neves86@gmail.com
+31|Débora Cardoso|18/06/1994|Feminino|Sorocaba|debora.cardoso94@outlook.com
+32|Vitor Hugo Pires|09/12/1988|Masculino|Blumenau|vitor.hugo88@gmail.com
+33|Carolina Rezende|12/02/1997|Feminino|Caxias do Sul|carolina.rezende97@hotmail.com
+34|Rodrigo Sales|22/05/1992|Masculino|Piracicaba|rodrigo.sales92@gmail.com
+35|Letícia Franco|06/08/1993|Feminino|Vitória|leticia.franco93@outlook.com
+36|Murilo Santana|19/04/1987|Masculino|Ponta Grossa|murilo.santana87@gmail.com
+37|Paula Antunes|31/10/1995|Feminino|Anápolis|paula.antunes95@yahoo.com
+38|Alexandre Cunha|28/02/1990|Masculino|Caruaru|alexandre.cunha90@gmail.com
+39|Elaine Souza|03/09/1996|Feminino|Maringá|elaine.souza96@hotmail.com
